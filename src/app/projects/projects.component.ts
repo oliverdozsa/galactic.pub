@@ -35,7 +35,7 @@ export class ProjectsComponent {
       description:
         'A task management system that plays like a trading card game — turn your to-dos into cards, build decks of quests, and level up by getting things done.',
       tags: ['Productivity', 'Gamification', 'TCG'],
-      status: 'beta',
+      status: 'live',
       url: 'https://choraforge.galactic.pub',
     },
   ];
