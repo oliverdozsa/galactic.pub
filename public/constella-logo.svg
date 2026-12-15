@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- The header mark (src/app/app.html), bolder for small sizes; accent-700 and stone-50 from src/styles.css. -->
+  <rect width="32" height="32" rx="8" fill="#2f5d46"/>
+  <path d="M7.5 23 16 9l8.5 11" fill="none" stroke="#f5f3ee" stroke-width="2.25"/>
+  <g fill="#f5f3ee"><circle cx="7.5" cy="23" r="3.75"/><circle cx="16" cy="9" r="3.75"/><circle cx="24.5" cy="20" r="3.75"/></g>
+</svg>

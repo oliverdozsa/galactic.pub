@@ -38,6 +38,16 @@ export class ProjectsComponent {
       status: 'live',
       url: 'https://choraforge.galactic.pub',
     },
+    {
+      id: 'constella',
+      name: 'Constella',
+      tagline: 'Decentralized peer-to-peer marketplace',
+      description:
+        'A marketplace of personal shops and trusted communities on Stellar. Smart contracts enforce ownership, handle listings and payments, while descriptions and images live on IPFS — no application backend or database. Currently running on testnet.',
+      tags: ['Marketplace', 'Stellar', 'IPFS'],
+      status: 'beta',
+      url: 'https://constella.galactic.pub',
+    },
   ];
 
   readonly statusLabel: Record<Project['status'], string> = {
